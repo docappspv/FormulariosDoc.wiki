@@ -16,7 +16,6 @@ Para crear los campos del formulario, haga click en **Campos**, seguido haga cli
 
 ![image](https://user-images.githubusercontent.com/58488533/96636370-d592ab00-12e2-11eb-9741-a6c897aad651.png)
 
-En el campo nombre, Coloque nombres 
 
 
 
