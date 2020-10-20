@@ -6,4 +6,14 @@ Una vez haya creado el formulario, haga click en el botón de **Editar**, para c
 
 ![image](https://user-images.githubusercontent.com/58488533/96634609-62883500-12e0-11eb-8a43-860db1190e74.png)
 
+Puede configurar los parámetros del formulario (Etiqueta, Asunto, Notificar A, Mensaje De, Máxima Cantidad de Respuestas, Fecha Cierre, Permitir edición de respuestas, Edición de respuestas hasta, Requiere Invitación, Descripción, Mensaje Agradecimiento, Mensaje De Invitación, entre otros).
+
+![image](https://user-images.githubusercontent.com/58488533/96635996-3ec5ee80-12e2-11eb-83e3-64039b69b362.png)
+
+Para crear los campos del formulario, haga click en **Campos**, seguido haga click en el botón de *Agregar*, se habilitará una fila en la cual podrá colocar la información del campo.
+
+![image](https://user-images.githubusercontent.com/58488533/96636475-f3f8a680-12e2-11eb-9e78-9588abb78346.png)
+
+![image](https://user-images.githubusercontent.com/58488533/96636370-d592ab00-12e2-11eb-9741-a6c897aad651.png)
+
 
