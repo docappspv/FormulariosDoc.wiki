@@ -16,9 +16,6 @@ Para crear los campos del formulario, haga click en **Campos**, seguido haga cli
 
 ![image](https://user-images.githubusercontent.com/58488533/96636370-d592ab00-12e2-11eb-9741-a6c897aad651.png)
 
-Diligencie los campos de **Nombre** -el nombre inicia en mayúscula. Si es una palabra compuesta por dos o mas palabras, se escriben sin espacio y cada palara inicia en mayúscula. Ejemplo: CampoUno-, **Etiqueta**, **Descripción** *(opcional)*, **Tipo** -text y textarea (campos de texto), email, number, file (archivos), section (títulos), date (fecha), checkbox y select (campos de selección), firma y hidden (campos ocultos)-
-
-
-
-
-
+Diligencie los campos del formulario, teniendo en cuenta:
+- **Nombre** -el nombre inicia en mayúscula. Si es una palabra compuesta por dos o mas palabras, se escriben sin espacio y cada palara inicia en mayúscula. Ejemplo: CampoUno-.
+- **Etiqueta**, **Descripción** *(opcional)*, **Tipo** -text y textarea (campos de texto), email, number, file (archivos), section (títulos), date (fecha), checkbox y select (campos de selección), firma y hidden (campos ocultos)-, **Visible**, **Requerido** -true para Si, false para No-,**Opciones** (Si los campos son tipo checkbox o select, deberá indicar las opciones de selección, escríbalas separadas por ";". Ejemplo: Opción 1;Opción 2;Opción 3), **Orden** -el orden en que estarán los campos en el formulario-
