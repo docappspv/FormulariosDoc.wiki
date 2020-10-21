@@ -18,4 +18,22 @@ Para crear los campos del formulario, haga click en **Campos**, seguido haga cli
 
 Diligencie los campos del formulario, teniendo en cuenta:
 - **Nombre** -el nombre inicia en mayúscula. Si es una palabra compuesta por dos o mas palabras, se escriben sin espacio y cada palara inicia en mayúscula. Ejemplo: CampoUno-.
-- **Etiqueta**, **Descripción** *(opcional)*, **Tipo** -text y textarea (campos de texto), email, number, file (archivos), section (títulos), date (fecha), checkbox y select (campos de selección), firma y hidden (campos ocultos)-, **Visible**, **Requerido** -true para Si, false para No-,**Opciones** (Si los campos son tipo checkbox o select, deberá indicar las opciones de selección, escríbalas separadas por ";". Ejemplo: Opción 1;Opción 2;Opción 3), **Orden** -el orden en que estarán los campos en el formulario-
+- **Etiqueta**.
+- **Descripción** *(opcional)*.
+- **Tipo** 
+  - text y textarea (campos de texto)
+  - email
+  - number
+  - file (archivos)
+  - section (títulos)
+  - date (fecha)
+  - checkbox y select (campos de selección)
+  - firma
+  - hidden (campos ocultos)-
+- **Visible** -true para Si, false para No, para usar visible condicional utilice expresiones: **getValor("Campo") == "Valor"**-
+- **Requerido** -true para Si, false para No-
+- **Opciones** (Si los campos son tipo checkbox o select, deberá indicar las opciones de selección, escríbalas separadas por ";". Ejemplo: Opción 1;Opción 2;Opción 3)
+- **Orden** -el orden en que estarán los campos en el formulario-
+
+![image](https://user-images.githubusercontent.com/58488533/96728263-8cda0100-1379-11eb-9d83-8c467955739c.png)
+
