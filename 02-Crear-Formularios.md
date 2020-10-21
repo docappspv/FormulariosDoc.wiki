@@ -37,3 +37,4 @@ Diligencie los campos del formulario, teniendo en cuenta:
 
 ![image](https://user-images.githubusercontent.com/58488533/96728263-8cda0100-1379-11eb-9d83-8c467955739c.png)
 
+Haga click en **Guardar**, para guardar los cambios realizados en el formulario.
